@@ -1,0 +1,11 @@
+{
+    "name": "Ubuntu RDP",
+    "image": "ubuntu:22.04",
+    "hostRequirements": { "memory": "4gb" },
+    "customizations": {
+        "vscode": {
+            "extensions": ["ms-vscode.remote-server"]
+        }
+    },
+    "postCreateCommand": "bash setup.sh"
+}
